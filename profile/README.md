@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="joyex-dark.png">
-    <img src="joyex-light.png" width="240" alt="Joyex">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joyex-tech/.github/main/profile/joyex-dark.png">
+    <img src="https://raw.githubusercontent.com/joyex-tech/.github/main/profile/joyex-light.png" width="240" alt="Joyex">
   </picture>
 </p>
 
