@@ -1,0 +1,1 @@
+Public profile and shared files of the [Joyex](https://github.com/joyex-tech) organization. `profile/README.md` is what visitors see; `SECURITY.md` applies to every public repository that has none of its own.
